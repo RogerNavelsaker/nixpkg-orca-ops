@@ -19,8 +19,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "orca-ops";
-              rev = "18c0f94";
-              hash = "sha256-eTZduNfVx9GqApOvJQO4GTgterOszsFkXmNhzmaK9T8=";
+              rev = "a5f517f";
+              hash = "sha256-wU75Yusc6oWxyWvmb4Lnz2FGR2jQ6MEMaSTLHFGxh8w=";
             };
             cargoHash = "sha256-p2DuZIl3CKhVGdXLNyVtHX7Y0BMAvKxmKf2/Vdwjjv4=";
             meta = {
