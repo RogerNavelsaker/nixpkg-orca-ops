@@ -1,0 +1,6 @@
+name = "orca-ops"
+include = ["/workspace/common/main"]
+
+[cache]
+substituters = ["https://rogernavelsaker.cachix.org"]
+trusted_public_keys = ["rogernavelsaker.cachix.org-1:n1DtzMNhA9Rz4Kg3xlXOi/KceULu8VrMbs9WXyMFQNQ="]
