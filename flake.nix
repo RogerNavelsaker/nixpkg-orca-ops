@@ -19,10 +19,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "orca-ops";
-              rev = "1d6a0f37036c502a6f359c7a6680d7ce15850296";
-              hash = "sha256-5FmhF9i8tqp6miZcOf9u58YV04XVSMla9VgmnzPbjy4=";
+              rev = "cdffcf05144112c1827355c3c33506babf3bcfe1";
+              hash = "sha256-PeM7uDWkC02VZbScHDuQOtnlkj85kWF3GtuJq5T3uGI=";
             };
-            cargoHash = "sha256-FS9b7vkGtdtSc0xzJV6+s8tV1jLrBLsSoF/t5hf/21w=";
+            cargoHash = "sha256-HUyDC3bYHSVWDI7GRQSUFO3ubJ0TmgpzZ9I1dBk/C4U=";
             meta = {
               description = "Batch fan-out and cleanup companion for orca-ide";
               license = with pkgs.lib.licenses; [ mit asl20 ];
